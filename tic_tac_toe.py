@@ -75,8 +75,8 @@ def play():
       if is_winner('X'):
         print("X won the game")
 
-      elif is_winner('Y'):
-        print("Y won the game")
+      elif is_winner('O'):
+        print("O won the game")
 
       else:
         print("Game is draw")
@@ -116,7 +116,7 @@ def play():
       except Exception as e:
         print("error",e)
 
-    player = '0' if player == 'X' else 'X'
+    player = 'O' if player == 'X' else 'X'
 
 
 play()

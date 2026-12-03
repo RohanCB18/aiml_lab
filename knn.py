@@ -18,7 +18,7 @@ X_test = scaler.transform(X_test)
 def knn_predict(x,k=5):
   distances = []
   for i in range(len(X_train)):
-    d = np.sqrt(np.sum((X_train[i]-x)) ** 2)
+    d = np.sqrt(np.sum((X_train[i]-x) ** 2))
     distances.append((d,y_train[i]))
 
   distances.sort()
