@@ -44,6 +44,9 @@ try:
 
     depth = int(math.log2(len(tree)))
 
+    while len(tree) > 2:
+        tree = [tree[i:i+2] for i in range(0, len(tree), 2)]
+
     result = alphabeta(tree, depth, -math.inf, math.inf, True)
 
     print("Optimal value:", result)
