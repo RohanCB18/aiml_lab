@@ -1,0 +1,16 @@
+knn:
+
+Enter sepal length: 5.0
+Enter sepal width: 3.4
+Enter petal length: 1.5
+Enter petal width: 0.2
+
+
+alpha beta:
+
+3 5 2 9 12 5 23 8
+
+
+a* search:
+
+start = (1,2,3,4,0,6,7,5,8)
